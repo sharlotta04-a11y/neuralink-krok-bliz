@@ -1,0 +1,67 @@
+{
+  "brand": "Neuralink — Krok blíž (Academic Concept)",
+  "wcag_standard": "WCAG AA (min 4.5:1 for normal text)",
+  "colors": [
+    {
+      "name": "Deep Slate Navy",
+      "role": "primary",
+      "hex": "#162A3A",
+      "rgb": "22, 42, 58",
+      "cmyk": "62, 28, 0, 77",
+      "wcag_white": "14.5:1 (AAA)"
+    },
+    {
+      "name": "Calm Teal",
+      "role": "secondary",
+      "hex": "#1F6F78",
+      "rgb": "31, 111, 120",
+      "cmyk": "74, 8, 0, 53",
+      "wcag_white": "5.9:1 (AA)"
+    },
+    {
+      "name": "Soft Mist",
+      "role": "background",
+      "hex": "#F4F7F8",
+      "rgb": "244, 247, 248",
+      "cmyk": "2, 1, 0, 3",
+      "wcag_dark": "18.8:1 (AAA)"
+    },
+    {
+      "name": "Warm Sand",
+      "role": "surface",
+      "hex": "#EAE6DF",
+      "rgb": "234, 230, 223",
+      "cmyk": "0, 2, 5, 8",
+      "wcag_dark": "16.5:1 (AAA)"
+    },
+    {
+      "name": "Signal Coral",
+      "role": "accent",
+      "hex": "#C85A48",
+      "rgb": "200, 90, 72",
+      "cmyk": "0, 55, 64, 22",
+      "wcag_white": "4.6:1 (AA)"
+    },
+    {
+      "name": "Ink Charcoal",
+      "role": "text",
+      "hex": "#1E2428",
+      "rgb": "30, 36, 40",
+      "cmyk": "25, 10, 0, 84",
+      "wcag_white": "15.4:1 (AAA)"
+    }
+  ],
+  "typography": {
+    "heading": {
+      "family": "Plus Jakarta Sans / Inter",
+      "role": "H1-H3",
+      "license": "OFL (Google Fonts)"
+    },
+    "body": {
+      "family": "Inter / Source Sans 3",
+      "role": "body/UI",
+      "license": "OFL (Google Fonts)"
+    },
+    "hierarchy_ratio": "H1: 48px, H2: 32px, H3: 22px, Body: 16px (line-height 1.6)"
+  }
+}

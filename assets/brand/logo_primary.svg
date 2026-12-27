@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 360" width="512" height="360">
+  <rect x="176" y="28" width="160" height="160" rx="38" fill="#162A3A"/>
+  <circle cx="256" cy="108" r="48" fill="none" stroke="#1F6F78" stroke-width="8" stroke-dasharray="220 75"/>
+  <circle cx="256" cy="108" r="27" fill="none" stroke="#F4F7F8" stroke-width="6"/>
+  <circle cx="294" cy="72" r="12" fill="#C85A48"/>
+  <text x="256" y="246" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="52" font-weight="700" fill="#162A3A" letter-spacing="1">NEURALINK</text>
+  <text x="256" y="284" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#1F6F78" letter-spacing="3">KROK BLÍŽ</text>
+  <text x="256" y="324" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#5A6872">Studentský akademický projekt · Není oficiální identita</text>
+</svg>

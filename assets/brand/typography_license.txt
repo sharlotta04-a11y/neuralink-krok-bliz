@@ -1,0 +1,21 @@
+TYPOGRAFIE A LICENCE — NEURALINK (KROK BLÍŽ)
+Akademický studentský projekt (není oficiální materiál Neuralink).
+
+1. Hlavní písmo (nadpisy H1–H3):
+   - Doporučené: Plus Jakarta Sans (fallback: Inter, DejaVu Sans)
+   - Licence: SIL Open Font License (OFL) — volně použitelné pro web i tisk.
+   - Zdroj: https://fonts.google.com/specimen/Plus+Jakarta+Sans
+
+2. Písmo pro text (body / UI / tabulky):
+   - Doporučené: Inter nebo Source Sans 3
+   - Licence: SIL Open Font License (OFL)
+   - Zdroj: https://fonts.google.com/specimen/Inter
+
+3. Hierarchie a čitelnost:
+   - H1: 48 px / line-height 1.15 / weight 700
+   - H2: 32 px / line-height 1.25 / weight 600
+   - H3: 22 px / line-height 1.35 / weight 600
+   - Body: 16 px / line-height 1.6 / weight 400
+   - Kontrast: WCAG AA (min. 4.5:1 pro běžný text)
+
+Poznámka k archivaci: Samotné soubory .ttf/.woff2 vkládejte do ZIP pouze pokud to licence výslovně povoluje; jinak přiložte tento licenční přehled a odkazy.
