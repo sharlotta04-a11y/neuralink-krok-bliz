@@ -1,0 +1,8 @@
+VEŘEJNÁ URL WEBU — NEURALINK (KROK BLÍŽ)
+========================================
+URL: https://DOPLNIT-VASI-URL.netlify.app
+
+Jak web zdarma publikovat za 1 minutu:
+1. Rozbalte archiv 07_web.zip tak, abyste měli složku 07_web/ (uvnitř jsou index.html, styles.css, script.js a assets/).
+2. Otevřete https://app.netlify.com/drop a přetáhněte celou složku 07_web/ do okna prohlížeče.
+3. Získaný veřejný odkaz zkopírujte na řádek URL výše a uložte tento soubor před odevzdáním finálního ZIP archivu.
